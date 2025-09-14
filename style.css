@@ -1,0 +1,227 @@
+ /* Custom styles for the geometric design */
+        .geometric-shape {
+            position: absolute;
+            width: 0;
+            height: 0;
+        }
+        
+        .triangle-light {
+            border-left: 15px solid transparent;
+            border-right: 15px solid transparent;
+            border-bottom: 26px solid #a7f3d0;
+        }
+        
+        .triangle-medium {
+            border-left: 15px solid transparent;
+            border-right: 15px solid transparent;
+            border-bottom: 26px solid #34d399;
+        }
+        
+        .triangle-dark {
+            border-left: 15px solid transparent;
+            border-right: 15px solid transparent;
+            border-bottom: 26px solid #059669;
+        }
+        
+        .triangle-darker {
+            border-left: 15px solid transparent;
+            border-right: 15px solid transparent;
+            border-bottom: 26px solid #047857;
+        }
+
+        /* Parallelogram shapes */
+        .parallelogram {
+            width: 30px;
+            height: 30px;
+            transform: skew(20deg);
+        }
+        
+        .parallelogram-light {
+            background-color: #a7f3d0;
+        }
+        
+        .parallelogram-medium {
+            background-color: #34d399;
+        }
+        
+        .parallelogram-dark {
+            background-color: #059669;
+        }
+        
+        .parallelogram-darker {
+            background-color: #047857;
+        }
+
+        /* Animation for geometric shapes */
+        .geometric-animation {
+            animation: float 6s ease-in-out infinite;
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-10px) rotate(2deg); }
+        }
+
+        /* Hover effects */
+        .btn-hover:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(52, 211, 153, 0.3);
+        }
+        
+        .icon-hover:hover {
+            transform: scale(1.1);
+        }
+      
+    
+    /* Custom gradient background */
+        .purple-gradient {
+            background: linear-gradient(135deg, #8b5cf6 0%, #a855f7 50%, #c084fc 100%);
+        }
+        
+        /* Phone mockup styles */
+        .phone-mockup {
+            width: 300px;
+            height: 600px;
+            background: linear-gradient(145deg, #2d3748, #1a202c);
+            border-radius: 45px;
+            padding: 6px;
+            position: relative;
+            box-shadow: 0 25px 60px rgba(0,0,0,0.4);
+        }
+        
+        .phone-screen {
+            width: 100%;
+            height: 100%;
+            background: white;
+            border-radius: 39px;
+            overflow: hidden;
+            position: relative;
+        }
+        
+        .phone-notch {
+            position: absolute;
+            top: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 140px;
+            height: 30px;
+            background: #2d3748;
+            border-radius: 0 0 20px 20px;
+            z-index: 20;
+        }
+        
+        /* Status bar styling */
+        .status-bar {
+            height: 44px;
+            background: #4fd1c7;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 25px;
+            padding-top: 10px;
+            color: white;
+            font-size: 14px;
+            font-weight: 600;
+        }
+        
+        /* Profile avatar styles */
+        .profile-avatar {
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 12px;
+            font-weight: bold;
+        }
+        
+        /* Receipt image placeholder */
+        .receipt-image {
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(45deg, #d2691e, #f4a460);
+            border-radius: 8px;
+        }
+        
+        /* Chart bar */
+        .chart-bar {
+            height: 20px;
+            background: #84cc16;
+            border-radius: 4px;
+            margin: 4px 0;
+        }
+        
+        /* Animations */
+        @keyframes slideInRight {
+            from { transform: translateX(50px); opacity: 0; }
+            to { transform: translateX(0); opacity: 1; }
+        }
+        
+        @keyframes slideInLeft {
+            from { transform: translateX(-50px); opacity: 0; }
+            to { transform: translateX(0); opacity: 1; }
+        }
+        
+        .animate-slide-in-left {
+            animation: slideInLeft 0.8s ease-out;
+        }
+        
+        .animate-slide-in-right {
+            animation: slideInRight 0.8s ease-out;
+        }
+        
+        .hover-lift:hover {
+            transform: translateY(-5px);
+            transition: transform 0.3s ease;
+        }
+        
+        /* Button hover effect */
+        .btn-glow:hover {
+            box-shadow: 0 0 20px rgba(255,255,255,0.3);
+            transform: translateY(-2px);
+            transition: all 0.3s ease;
+        }
+        /* Custom animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .animate-fade-in-up {
+            animation: fadeInUp 0.6s ease-out forwards;
+        }
+        
+        .animate-delay-1 { animation-delay: 0.1s; }
+        .animate-delay-2 { animation-delay: 0.2s; }
+        .animate-delay-3 { animation-delay: 0.3s; }
+        .animate-delay-4 { animation-delay: 0.4s; }
+        .animate-delay-5 { animation-delay: 0.5s; }
+        .animate-delay-6 { animation-delay: 0.6s; }
+        
+        /* Custom icons */
+        .feature-icon {
+            display: inline-block;
+            width: 20px;
+            height: 20px;
+            margin-right: 12px;
+            flex-shrink: 0;
+        }
+        
+        /* Hover effects */
+        .feature-item:hover {
+            transform: translateX(4px);
+            transition: transform 0.2s ease;
+        }
+        
+        .feature-item {
+            opacity: 0;
+            animation: fadeInUp 0.6s ease-out forwards;
+        }

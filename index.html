@@ -1,0 +1,767 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Splitwise - Less stress when sharing expenses</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gray-50 font-sans">
+    <!-- Header -->
+    <header class="bg-white shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo -->
+                <div class="flex items-center">
+                    <div class="w-8 h-8 bg-gradient-to-br from-emerald-400 to-teal-600 rounded transform rotate-12 mr-3"></div>
+                    <span class="text-2xl font-bold text-gray-800">SavSplit</span>
+                </div>
+                
+                <!-- Navigation -->
+                <div class="flex items-center space-x-4">
+                    <button class="text-emerald-600 font-semibold hover:text-emerald-700 transition-colors">
+                        Log in
+                    </button>
+                    <button class="bg-emerald-500 text-white px-6 py-2 rounded-lg font-semibold hover:bg-emerald-600 transition-all btn-hover">
+                        Sign up
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <!-- Left Content -->
+                <div class="relative z-10">
+                    <h1 class="text-5xl lg:text-6xl font-bold text-gray-800 leading-tight mb-8">
+                        Less stress when <br>
+                        sharing expenses <br>
+                        <span class="text-emerald-500">on trips.</span>
+                    </h1>
+                    
+                    <!-- Icons -->
+                    <div class="flex space-x-6 mb-8">
+                        <div class="w-12 h-12 bg-emerald-500 rounded-lg flex items-center justify-center icon-hover transition-transform cursor-pointer">
+                            <svg class="w-6 h-6 text-white" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M21 16v-2l-8-5V3.5c0-.83-.67-1.5-1.5-1.5S10 2.67 10 3.5V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z"/>
+                            </svg>
+                        </div>
+                        <div class="w-12 h-12 bg-purple-300 rounded-lg flex items-center justify-center icon-hover transition-transform cursor-pointer">
+                            <svg class="w-6 h-6 text-purple-600" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/>
+                            </svg>
+                        </div>
+                        <div class="w-12 h-12 bg-pink-300 rounded-lg flex items-center justify-center icon-hover transition-transform cursor-pointer">
+                            <svg class="w-6 h-6 text-pink-600" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+                            </svg>
+                        </div>
+                        <div class="w-12 h-12 bg-gray-300 rounded-lg flex items-center justify-center icon-hover transition-transform cursor-pointer">
+                            <svg class="w-6 h-6 text-gray-600" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M6 2c-1.1 0-1.99.9-1.99 2L4 20c0 1.1.89 2 2 2h8c1.1 0 2-.9 2-2V8l-6-6H6zm7 7V3.5L18.5 9H13z"/>
+                            </svg>
+                        </div>
+                    </div>
+                    
+                    <p class="text-lg text-gray-600 mb-8 max-w-md">
+                        Keep track of your shared expenses and balances with housemates, trips, groups, friends, and family.
+                    </p>
+                    
+                    <button class="bg-emerald-500 text-white px-8 py-4 rounded-lg text-lg font-semibold hover:bg-emerald-600 transition-all btn-hover mb-6">
+                        Sign up
+                    </button>
+                    
+                    <div class="text-sm text-gray-500">
+                        Free for 📱 iPhone, 🤖 Android, and web.
+                    </div>
+                </div>
+                
+                <!-- Right Geometric Design -->
+                <div class="relative h-96 lg:h-[600px]" id="geometricContainer">
+                    <!-- This will be populated by JavaScript -->
+                </div>
+            </div>
+        </div>
+    </main>
+     <!-- Full Width Grid -->
+  <div class="flex flex-col gap-y-0 w-full">
+
+    <!-- Section 1 -->
+    <div class="grid grid-cols-1 lg:grid-cols-2 w-full">
+
+      <!-- Left Side (Black BG) -->
+      <div class="bg-black flex flex-col items-center justify-center p-8">
+        <h2 class="text-3xl font-bold text-white mb-4">Track balances</h2>
+        <p class="text-gray-400 mb-6 text-center">
+          Keep track of shared expenses, balances,<br>
+          and who owes who.
+        </p>
+        <div class="phone-mockup hover:scale-105 transition">
+          <div class="phone-screen">
+            <div class="notch"></div>
+            <img src="screen1.jpg" alt="App Screenshot 1">
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Side (Green BG) -->
+      <div class="bg-emerald-500 flex flex-col items-center justify-center p-8">
+        <h2 class="text-3xl font-bold text-white mb-4">Organize expenses</h2>
+        <p class="text-emerald-100 mb-6 text-center">
+          Split expenses with any group:<br>
+          trips, housemates, friends, and family.
+        </p>
+        <div class="phone-mockup hover:scale-105 transition">
+          <div class="phone-screen">
+            <div class="notch"></div>
+            <img src="screen2.jpg" alt="App Screenshot 2">
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Section 2 -->
+    <div class="grid grid-cols-1 lg:grid-cols-2 w-full">
+
+      <!-- Left Side (Orange BG) -->
+      <div class="bg-orange-500 flex flex-col items-center justify-center p-8">
+        <h2 class="text-3xl font-bold text-white mb-4">Add expenses easily</h2>
+        <p class="text-orange-100 mb-6 text-center">
+          Quickly add expenses on the go before<br>
+          you forget who paid.
+        </p>
+        <div class="phone-mockup hover:scale-105 transition">
+          <div class="phone-screen">
+            <div class="notch"></div>
+            <img src="screen3.jpg" alt="App Screenshot 3">
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Side (Black BG) -->
+      <div class="bg-black flex flex-col items-center justify-center p-8">
+        <h2 class="text-3xl font-bold text-white mb-4">Pay friends back</h2>
+        <p class="text-gray-400 mb-6 text-center">
+          Settle up with a friend and record any<br>
+          cash or online payment.
+        </p>
+        <div class="phone-mockup hover:scale-105 transition">
+          <div class="phone-screen">
+            <div class="notch"></div>
+            <img src="screen 4.jpg" alt="App Screenshot 4">
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+  <div class="purple-gradient min-h-screen overflow-hidden">
+    <div class="min-h-screen flex items-center justify-center px-8 py-12">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 max-w-6xl w-full items-center">
+            
+            <!-- Left Content -->
+            <div class="text-center lg:text-left animate-slide-in-left">
+                <h1 class="text-5xl lg:text-6xl font-bold text-white mb-8 leading-tight">
+                    Get even more with PRO
+                </h1>
+                
+                <p class="text-xl text-purple-100 mb-10 leading-relaxed max-w-lg">
+                    Get even more organized with receipt scanning, 
+                    charts and graphs, currency conversion, and 
+                    more!
+                </p>
+                
+                <button class="bg-white bg-opacity-20 backdrop-blur-sm text-white border-2 border-white border-opacity-30 px-10 py-4 rounded-xl text-lg font-semibold hover:bg-opacity-30 transition-all btn-glow">
+                    Sign up
+                </button>
+            </div>
+            
+            <!-- Right Phone Mockup -->
+            <div class="flex justify-center lg:justify-end animate-slide-in-right">
+                <div class="phone-mockup hover-lift">
+                    <div class="phone-screen">
+                        <div class="phone-notch"></div>
+                        
+                        <!-- Status Bar -->
+                        <div class="status-bar">
+                            <span>2:42</span>
+                            <div class="flex items-center space-x-1">
+                                <div class="flex space-x-1">
+                                    <div class="w-1 h-1 bg-white rounded-full"></div>
+                                    <div class="w-1 h-1 bg-white rounded-full"></div>
+                                    <div class="w-1 h-1 bg-white rounded-full"></div>
+                                    <div class="w-1 h-1 bg-white rounded-full"></div>
+                                </div>
+                                <span class="text-xs">LTE</span>
+                                <div class="w-6 h-3 border border-white rounded-sm">
+                                    <div class="w-5 h-2 bg-white rounded-sm mt-0.5 ml-0.5"></div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Header -->
+                        <div class="bg-teal-400 px-6 py-4 flex items-center justify-between text-white">
+                            <button>
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path>
+                                </svg>
+                            </button>
+                            <h2 class="text-lg font-bold">Details</h2>
+                            <div class="flex space-x-3">
+                                <button>
+                                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"></path>
+                                    </svg>
+                                </button>
+                                <button>
+                                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"></path>
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                        
+                        <!-- Main Content -->
+                        <div class="p-6 bg-white">
+                            <!-- Expense Header -->
+                            <div class="flex items-center justify-between mb-6">
+                                <div class="flex items-center space-x-4">
+                                    <div class="w-12 h-12 bg-orange-100 rounded-full flex items-center justify-center">
+                                        <svg class="w-6 h-6 text-orange-600" fill="currentColor" viewBox="0 0 24 24">
+                                            <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/>
+                                        </svg>
+                                    </div>
+                                    <div>
+                                        <h3 class="text-lg font-bold text-gray-800">Ellie's Bakery</h3>
+                                        <div class="text-2xl font-bold text-gray-800">$102.71</div>
+                                    </div>
+                                </div>
+                                <div class="receipt-image"></div>
+                            </div>
+                            
+                            <!-- Group Info -->
+                            <div class="flex items-center space-x-2 mb-4">
+                                <div class="profile-avatar bg-gradient-to-r from-pink-400 to-red-400">💜</div>
+                                <span class="text-sm text-gray-600 font-medium">Home Sweet Home</span>
+                            </div>
+                            
+                            <!-- Date Info -->
+                            <div class="text-xs text-gray-500 mb-6">
+                                <div>June 4, 2019</div>
+                                <div>Added by you on July 1, 2019</div>
+                                <div>Last updated by you on July 1, 2019</div>
+                            </div>
+                            
+                        
+                            <!-- Spending by Category -->
+                            <div class="border-t pt-4">
+                                <h4 class="text-sm font-bold text-gray-700 mb-4">Spending by category</h4>
+                                
+                                <div class="mb-3">
+                                    <div class="text-sm text-gray-600 mb-1">Home Sweet Home • Dining out</div>
+                                    
+                                    <div class="space-y-2">
+                                        <div class="flex justify-between items-center">
+                                            <span class="text-xs text-gray-500">May</span>
+                                            <span class="text-xs text-gray-600">$0.00</span>
+                                        </div>
+                                        
+                                        <div class="flex justify-between items-center">
+                                            <span class="text-xs text-gray-500">June</span>
+                                            <span class="text-xs text-gray-800 font-medium">$102.71</span>
+                                        </div>
+                                        <div class="chart-bar" style="width: 100%;"></div>
+                                        
+                                        <div class="flex justify-between items-center">
+                                            <span class="text-xs text-gray-500">July</span>
+                                            <span class="text-xs text-gray-600">$0.00</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    </div>
+<div class="bg-gray-50 min-h-screen">
+    <!-- Main Container -->
+    <div class="max-w-7xl mx-auto px-6 py-16">
+        <!-- Header -->
+        <div class="text-center mb-16">
+            <h1 class="text-5xl lg:text-6xl font-bold text-gray-800 mb-4">
+                The whole nine yards
+            </h1>
+        </div>
+        
+        <!-- Features Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12 mb-16">
+            
+            <!-- Column 1 - Core Features -->
+            <div class="space-y-6">
+                <div class="feature-item animate-delay-1 flex items-start">
+                    <div class="feature-icon">
+                        <svg class="w-5 h-5 text-emerald-500" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M16 4c0-1.11.89-2 2-2s2 .89 2 2-.89 2-2 2-2-.89-2-2zM4 18v-4h2v-2.5c0-1.1.9-2 2-2h2V8c0-1.1.9-2 2-2h2c1.1 0 2 .9 2 2v1.5h2c1.1 0 2 .9 2 2V14h2v4H4z"/>
+                        </svg>
+                    </div>
+                    <span class="text-lg text-gray-700">Add groups and friends</span>
+                </div>
+                
+                <div class="feature-item animate-delay-2 flex items-start">
+                    <div class="feature-icon">
+                        <svg class="w-5 h-5 text-emerald-500" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M7 4V2C7 1.45 7.45 1 8 1S9 1.45 9 2V4H15V2C15 1.45 15.45 1 16 1S17 1.45 17 2V4H20C21.1 4 22 4.9 22 6V20C22 21.1 21.1 22 20 22H4C2.9 22 2 21.1 2 20V6C2 4.9 2.9 4 4 4H7ZM20 8H4V20H20V8ZM6 12H8V10H6V12ZM10 12H12V10H10V12ZM14 12H16V10H14V12Z"/>
+                        </svg>
+                    </div>
+                    <span class="text-lg text-gray-700">Split expenses, record debts</span>
+                </div>
+                
+                <div class="feature-item animate-delay-3 flex items-start">
+                    <div class="feature-icon">
+                        <svg class="w-5 h-5 text-emerald-500" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M13 7H11V11H7V13H11V17H13V13H17V11H13V7ZM12 2C6.48 2 2 6.48 2 12S6.48 22 12 22 22 17.52 22 12 17.52 2 12 2ZM12 20C7.59 20 4 16.41 4 12S7.59 4 12 4 20 7.59 20 12 16.41 20 12 20Z"/>
+                        </svg>
+                    </div>
+                    <span class="text-lg text-gray-700">Equal or unequal splits</span>
+                </div>
+                
+                <div class="feature-item animate-delay-4 flex items-start">
+                    <div class="feature-icon">
+                        <svg class="w-5 h-5 text-emerald-500" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M9 11H7V9H9V11ZM13 11H11V9H13V11ZM17 11H15V9H17V11ZM19 3H18V1H16V3H8V1H6V3H5C3.9 3 3 3.9 3 5V19C3 20.1 3.9 21 5 21H19C20.1 21 21 20.1 21 19V5C21 3.9 20.1 3 19 3ZM19 19H5V8H19V19Z"/>
+                        </svg>
+                    </div>
+                    <span class="text-lg text-gray-700">Split by % or shares</span>
+                </div>
+                
+                <div class="feature-item animate-delay-5 flex items-start">
+                    <div class="feature-icon">
+                        <svg class="w-5 h-5 text-emerald-500" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M11.8 10.9C9.53 10.31 8.8 9.7 8.8 8.75C8.8 7.66 9.81 6.9 11.5 6.9C13.28 6.9 13.94 7.75 14 9H16.21C16.14 7.28 15.09 5.7 13 5.19V3H10V5.16C8.06 5.58 6.5 6.84 6.5 8.77C6.5 11.08 8.41 12.23 11.2 12.9C13.7 13.5 14.2 14.38 14.2 15.31C14.2 16 13.71 17.1 11.5 17.1C9.44 17.1 8.63 16.18 8.52 15H6.32C6.44 17.19 8.08 18.42 10 18.83V21H13V18.85C14.95 18.5 16.5 17.35 16.5 15.3C16.5 12.46 14.07 11.5 11.8 10.9Z"/>
+                        </svg>
+                    </div>
+                    <span class="text-lg text-gray-700">Calculate total balances</span>
+                </div>
+                
+                <div class="feature-item animate-delay-6 flex items-start">
+                    <div class="feature-icon">
+                        <svg class="w-5 h-5 text-emerald-500" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 2L2 7L12 12L22 7L12 2ZM2 17L12 22L22 17L12 12L2 17Z"/>
+                        </svg>
+                    </div>
+                    <span class="text-lg text-gray-700">Simplify debts</span>
+                </div>
+                
+                <div class="feature-item animate-delay-1 flex items-start">
+                    <div class="feature-icon">
+                        <svg class="w-5 h-5 text-emerald-500" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 2C6.48 2 2 6.48 2 12C2 17.52 6.48 22 12 22C17.52 22 22 17.52 22 12C22 6.48 17.52 2 12 2ZM13 17H11V15H13V17ZM13 13H11V7H13V13Z"/>
+                        </svg>
+                    </div>
+                    <span class="text-lg text-gray-700">Recurring expenses</span>
+                </div>
+                
+                <div class="feature-item animate-delay-2 flex items-start">
+                    <div class="feature-icon">
+                        <svg class="w-5 h-5 text-emerald-500" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M1 9L9 1L21 13L13 21L1 9ZM8 12.5C7.17 12.5 6.5 11.83 6.5 11S7.17 9.5 8 9.5 9.5 10.17 9.5 11 8.83 12.5 8 12.5Z"/>
+                        </svg>
+                    </div>
+                    <span class="text-lg text-gray-700">Offline mode</span>
+                </div>
+            </div>
+            
+            <!-- Column 2 - Extended Features -->
+            <div class="space-y-6">
+                <div class="feature-item animate-delay-2 flex items-start">
+                    <div class="feature-icon">
+                        <svg class="w-5 h-5 text-emerald-500" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M19.35 10.04C18.67 6.59 15.64 4 12 4C9.11 4 6.6 5.64 5.35 8.04C2.34 8.36 0 10.91 0 14C0 17.31 2.69 20 6 20H19C21.76 20 24 17.76 24 15C24 12.36 21.95 10.22 19.35 10.04Z"/>
+                        </svg>
+                    </div>
+                    <span class="text-lg text-gray-700">Cloud sync</span>
+                </div>
+                
+                <div class="feature-item animate-delay-3 flex items-start">
+                    <div class="feature-icon">
+                        <svg class="w-5 h-5 text-emerald-500" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M11.8 10.9C9.53 10.31 8.8 9.7 8.8 8.75C8.8 7.66 9.81 6.9 11.5 6.9C13.28 6.9 13.94 7.75 14 9H16.21C16.14 7.28 15.09 5.7 13 5.19V3H10V5.16C8.06 5.58 6.5 6.84 6.5 8.77C6.5 11.08 8.41 12.23 11.2 12.9C13.7 13.5 14.2 14.38 14.2 15.31C14.2 16 13.71 17.1 11.5 17.1C9.44 17.1 8.63 16.18 8.52 15H6.32C6.44 17.19 8.08 18.42 10 18.83V21H13V18.85C14.95 18.5 16.5 17.35 16.5 15.3C16.5 12.46 14.07 11.5 11.8 10.9Z"/>
+                        </svg>
+                    </div>
+                    <span class="text-lg text-gray-700">Spending totals</span>
+                </div>
+                
+                <div class="feature-item animate-delay-4 flex items-start">
+                    <div class="feature-icon">
+                        <svg class="w-5 h-5 text-emerald-500" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 2L2 7L12 12L22 7L12 2ZM2 17L12 22L22 17L12 12L2 17ZM2 12L12 17L22 12"/>
+                        </svg>
+                    </div>
+                    <span class="text-lg text-gray-700">Categorize expenses</span>
+                </div>
+                
+                <div class="feature-item animate-delay-5 flex items-start">
+                    <div class="feature-icon">
+                        <svg class="w-5 h-5 text-emerald-500" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12.87 15.07L10.33 12.56L10.36 12.53C12.1 10.59 13.34 8.36 14.07 6H17V4H10V2H8V4H1V6H12.17C11.5 7.92 10.44 9.75 9 11.35C8.07 10.32 7.3 9.19 6.69 8H4.69C5.42 9.63 6.42 11.17 7.67 12.56L2.58 17.58L4 19L9 14L12.11 17.11L12.87 15.07ZM18.5 10H16.5L12 22H14L15.12 19H19.87L21 22H23L18.5 10ZM15.88 17L17.5 12.67L19.12 17H15.88Z"/>
+                        </svg>
+                    </div>
+                    <span class="text-lg text-gray-700">7+ languages</span>
+                </div>
+                
+                <div class="feature-item animate-delay-6 flex items-start">
+                    <div class="feature-icon">
+                        <svg class="w-5 h-5 text-emerald-500" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M11.8 10.9C9.53 10.31 8.8 9.7 8.8 8.75C8.8 7.66 9.81 6.9 11.5 6.9C13.28 6.9 13.94 7.75 14 9H16.21C16.14 7.28 15.09 5.7 13 5.19V3H10V5.16C8.06 5.58 6.5 6.84 6.5 8.77C6.5 11.08 8.41 12.23 11.2 12.9C13.7 13.5 14.2 14.38 14.2 15.31C14.2 16 13.71 17.1 11.5 17.1C9.44 17.1 8.63 16.18 8.52 15H6.32C6.44 17.19 8.08 18.42 10 18.83V21H13V18.85C14.95 18.5 16.5 17.35 16.5 15.3C16.5 12.46 14.07 11.5 11.8 10.9Z"/>
+                        </svg>
+                    </div>
+                    <span class="text-lg text-gray-700">100+ currencies</span>
+                </div>
+                
+                <div class="feature-item animate-delay-1 flex items-start">
+                    <div class="feature-icon">
+                        <svg class="w-5 h-5 text-emerald-500" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M3 17.25V21H6.75L17.81 9.94L14.06 6.19L3 17.25ZM20.71 7.04C21.1 6.65 21.1 6.02 20.71 5.63L18.37 3.29C17.98 2.9 17.35 2.9 16.96 3.29L15.13 5.12L18.88 8.87L20.71 7.04Z"/>
+                        </svg>
+                    </div>
+                    <span class="text-lg text-gray-700">Payment integrations</span>
+                </div>
+                
+                <div class="feature-item animate-delay-2 flex items-start">
+                    <div class="feature-icon">
+                        <svg class="w-5 h-5 text-purple-500" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 2C6.48 2 2 6.48 2 12S6.48 22 12 22 22 17.52 22 12 17.52 2 12 2ZM13 17H11V15H13V17ZM13 13H11V7H13V13Z"/>
+                        </svg>
+                    </div>
+                    <span class="text-lg text-gray-700">Unlimited expenses</span>
+                </div>
+                
+                <div class="feature-item animate-delay-3 flex items-start">
+                    <div class="feature-icon">
+                        <svg class="w-5 h-5 text-purple-500" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M14 2H6C4.9 2 4 2.9 4 4V20C4 21.1 4.89 22 5.99 22H18C19.1 22 20 21.1 20 20V8L14 2ZM18 20H6V4H13V9H18V20Z"/>
+                        </svg>
+                    </div>
+                    <span class="text-lg text-gray-700">Transaction import</span>
+                </div>
+            </div>
+            
+            <!-- Column 3 - Pro Features -->
+            <div class="space-y-6">
+                <div class="feature-item animate-delay-3 flex items-start">
+                    <div class="feature-icon">
+                        <svg class="w-5 h-5 text-purple-500" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M11.8 10.9C9.53 10.31 8.8 9.7 8.8 8.75C8.8 7.66 9.81 6.9 11.5 6.9C13.28 6.9 13.94 7.75 14 9H16.21C16.14 7.28 15.09 5.7 13 5.19V3H10V5.16C8.06 5.58 6.5 6.84 6.5 8.77C6.5 11.08 8.41 12.23 11.2 12.9C13.7 13.5 14.2 14.38 14.2 15.31C14.2 16 13.71 17.1 11.5 17.1C9.44 17.1 8.63 16.18 8.52 15H6.32C6.44 17.19 8.08 18.42 10 18.83V21H13V18.85C14.95 18.5 16.5 17.35 16.5 15.3C16.5 12.46 14.07 11.5 11.8 10.9Z"/>
+                        </svg>
+                    </div>
+                    <span class="text-lg text-gray-700">Currency conversion</span>
+                </div>
+                
+                <div class="feature-item animate-delay-4 flex items-start">
+                    <div class="feature-icon">
+                        <svg class="w-5 h-5 text-purple-500" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M9 11H7V9H9V11ZM13 11H11V9H13V11ZM17 11H15V9H17V11ZM19 3H18V1H16V3H8V1H6V3H5C3.89 3 3 3.9 3 5V19C3 20.1 3.89 21 5 21H19C20.11 21 21 20.1 21 19V5C21 3.9 20.11 3 19 3ZM19 19H5V8H19V19Z"/>
+                        </svg>
+                    </div>
+                    <span class="text-lg text-gray-700">Receipt scanning</span>
+                </div>
+                
+                <div class="feature-item animate-delay-5 flex items-start">
+                    <div class="feature-icon">
+                        <svg class="w-5 h-5 text-purple-500" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M3 17.25V21H6.75L17.81 9.94L14.06 6.19L3 17.25ZM20.71 7.04C21.1 6.65 21.1 6.02 20.71 5.63L18.37 3.29C17.98 2.9 17.35 2.9 16.96 3.29L15.13 5.12L18.88 8.87L20.71 7.04Z"/>
+                        </svg>
+                    </div>
+                    <span class="text-lg text-gray-700">Itemization</span>
+                </div>
+                
+                <div class="feature-item animate-delay-6 flex items-start">
+                    <div class="feature-icon">
+                        <svg class="w-5 h-5 text-purple-500" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M19 3H5C3.9 3 3 3.9 3 5V19C3 20.1 3.9 21 5 21H19C20.1 21 21 20.1 21 19V5C21 3.9 20.1 3 19 3ZM9 17H7V10H9V17ZM13 17H11V7H13V17ZM17 17H15V13H17V17Z"/>
+                        </svg>
+                    </div>
+                    <span class="text-lg text-gray-700">Charts and graphs</span>
+                </div>
+                
+                <div class="feature-item animate-delay-1 flex items-start">
+                    <div class="feature-icon">
+                        <svg class="w-5 h-5 text-purple-500" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M15.5 14H20.5L19 15.5L20.5 17H15.5C14.1 17 13 15.9 13 14.5S14.1 12 15.5 12H20.5L19 13.5L20.5 15H15.5V14ZM10 6L8.59 7.41L13.17 12L8.59 16.59L10 18L16 12L10 6Z"/>
+                        </svg>
+                    </div>
+                    <span class="text-lg text-gray-700">Expense search</span>
+                </div>
+                
+                <div class="feature-item animate-delay-2 flex items-start">
+                    <div class="feature-icon">
+                        <svg class="w-5 h-5 text-purple-500" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M17 3H5C3.89 3 3 3.9 3 5V19C3 20.1 3.89 21 5 21H19C20.1 21 21 20.1 21 19V7L17 3ZM19 19H5V5H16.17L19 7.83V19ZM7 15H17V17H7V15ZM7 11H17V13H7V11ZM7 7H14V9H7V7Z"/>
+                        </svg>
+                    </div>
+                    <span class="text-lg text-gray-700">Save default splits</span>
+                </div>
+                
+                <div class="feature-item animate-delay-3 flex items-start">
+                    <div class="feature-icon">
+                        <svg class="w-5 h-5 text-purple-500" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 2C6.48 2 2 6.48 2 12S6.48 22 12 22 22 17.52 22 12 17.52 2 12 2ZM13 17H11V15H13V17ZM13 13H11V7H13V13Z"/>
+                        </svg>
+                    </div>
+                    <span class="text-lg text-gray-700">A totally ad-free experience</span>
+                </div>
+                
+                <div class="feature-item animate-delay-4 flex items-start">
+                    <div class="feature-icon">
+                        <svg class="w-5 h-5 text-purple-500" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 2L2 7L12 12L22 7L12 2ZM2 17L12 22L22 17L12 12L2 17ZM2 12L12 17L22 12"/>
+                        </svg>
+                    </div>
+                    <span class="text-lg text-gray-700">Early access to new features</span>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Legend -->
+        <div class="flex flex-col sm:flex-row justify-center items-center space-y-4 sm:space-y-0 sm:space-x-8">
+            <div class="flex items-center">
+                <div class="w-5 h-5 bg-emerald-500 rounded mr-3"></div>
+                <span class="text-lg text-gray-700 font-medium">Core features</span>
+            </div>
+            <div class="flex items-center">
+                <div class="w-5 h-5 bg-purple-500 rounded mr-3"></div>
+                <span class="text-lg text-gray-700 font-medium">Pro features</span>
+            </div>
+        </div>
+    </div>
+    
+</div>
+
+<div class="bg-gray-50 p-8">
+    <div class="max-w-7xl mx-auto">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            
+            <!-- Card 1 - Financial Times -->
+            <div class="bg-white rounded-2xl shadow-sm border border-gray-200 p-6 flex flex-col justify-between h-64">
+                <p class="text-gray-800 text-base leading-relaxed mb-auto">
+                    "Fundamental" for tracking finances. As good as WhatsApp for containing awkwardness.
+                </p>
+                <div class="flex items-center gap-3 mt-6">
+                    <div class="w-10 h-10 bg-orange-100 rounded-lg flex items-center justify-center">
+                        <span class="text-orange-900 font-serif text-lg font-bold">FT</span>
+                    </div>
+                    <span class="text-gray-700 text-sm italic">Financial Times</span>
+                </div>
+            </div>
+
+            <!-- Card 2 - Ahah S -->
+            <div class="bg-white rounded-2xl shadow-sm border border-gray-200 p-6 flex flex-col justify-between h-64">
+                <p class="text-gray-800 text-base leading-relaxed mb-auto">
+                    Life hack for group trips. Amazing tool to use when traveling with friends! Makes life so easy!!
+                </p>
+                <div class="flex items-center justify-between mt-6">
+                    <span class="text-gray-700 text-sm italic">Ahah S, iOS</span>
+                </div>
+            </div>
+
+            <!-- Card 3 - NY Times -->
+            <div class="bg-white rounded-2xl shadow-sm border border-gray-200 p-6 flex flex-col justify-between h-64">
+                <p class="text-gray-800 text-base leading-relaxed mb-auto">
+                    Makes it easy to split everything from your dinner bill to rent.
+                </p>
+                <div class="flex items-center gap-3 mt-6">
+                    <div class="w-10 h-10 bg-gray-100 rounded-lg flex items-center justify-center">
+                        <span class="text-gray-900 font-serif text-xl font-bold">T</span>
+                    </div>
+                    <span class="text-gray-700 text-sm italic">NY Times</span>
+                </div>
+            </div>
+
+            <!-- Card 4 - Haseena C -->
+            <div class="bg-white rounded-2xl shadow-sm border border-gray-200 p-6 flex flex-col justify-between h-64">
+                <p class="text-gray-800 text-base leading-relaxed mb-auto">
+                    So amazing to have this app manage balances and help keep money out of relationships. love it!
+                </p>
+                <div class="flex items-center justify-between mt-6">
+                    <span class="text-gray-700 text-sm italic">Haseena C, Android</span>
+                </div>
+            </div>
+
+            <!-- Card 5 - Business Insider -->
+            <div class="bg-white rounded-2xl shadow-sm border border-gray-200 p-6 flex flex-col justify-between h-64">
+                <p class="text-gray-800 text-base leading-relaxed mb-auto">
+                    I never fight with roommates over bills because of this genius expense-splitting app
+                </p>
+                <div class="flex items-center gap-3 mt-6">
+                    <div class="w-10 h-10 bg-teal-700 rounded-lg flex items-center justify-center">
+                        <div class="flex flex-col items-center">
+                            <span class="text-white text-[6px] leading-none font-semibold">BUSINESS</span>
+                            <span class="text-white text-[6px] leading-none font-semibold">INSIDER</span>
+                        </div>
+                    </div>
+                    <span class="text-gray-700 text-sm italic">Business Insider</span>
+                </div>
+            </div>
+
+            <!-- Card 6 - Trickseyus -->
+            <div class="bg-white rounded-2xl shadow-sm border border-gray-200 p-6 flex flex-col justify-between h-64">
+                <p class="text-gray-800 text-base leading-relaxed mb-auto">
+                    I use it everyday. I use it for trips, roommates, loans. I love splitwise.
+                </p>
+                <div class="flex items-center justify-between mt-6">
+                    <span class="text-gray-700 text-sm italic">Trickseyus, iOS</span>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<div class="bg-gray-50">
+    <!-- Footer -->
+    <footer class="relative bg-white pt-16 pb-32 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-8">
+            <div class="grid grid-cols-1 md:grid-cols-5 gap-8 mb-8">
+                <!-- Splitwise Column -->
+                <div>
+                    <h3 class="text-[#1CC29F] font-semibold mb-4">Savsplit</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-600 hover:text-gray-900 text-sm">About</a></li>
+                        <li><a href="#" class="text-gray-600 hover:text-gray-900 text-sm">Press</a></li>
+                        <li><a href="#" class="text-gray-600 hover:text-gray-900 text-sm">Blog</a></li>
+                        <li><a href="#" class="text-gray-600 hover:text-gray-900 text-sm">Jobs</a></li>
+                        <li><a href="#" class="text-gray-600 hover:text-gray-900 text-sm">Calculators</a></li>
+                        <li><a href="#" class="text-gray-600 hover:text-gray-900 text-sm">API</a></li>
+                    </ul>
+                </div>
+
+                <!-- Account Column -->
+                <div>
+                    <h3 class="text-orange-500 font-semibold mb-4">Account</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-600 hover:text-gray-900 text-sm">Log in</a></li>
+                        <li><a href="#" class="text-gray-600 hover:text-gray-900 text-sm">Sign up</a></li>
+                        <li><a href="#" class="text-gray-600 hover:text-gray-900 text-sm">Reset password</a></li>
+                        <li><a href="#" class="text-gray-600 hover:text-gray-900 text-sm">Settings</a></li>
+                        <li><a href="#" class="text-gray-600 hover:text-gray-900 text-sm">Splitwise Pro</a></li>
+                        <li><a href="#" class="text-gray-600 hover:text-gray-900 text-sm">Splitwise Pay</a></li>
+                        <li><a href="#" class="text-gray-600 hover:text-gray-900 text-sm">Splitwise Card</a></li>
+                    </ul>
+                </div>
+
+                <!-- More Column -->
+                <div>
+                    <h3 class="text-gray-700 font-semibold mb-4">More</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-600 hover:text-gray-900 text-sm">Contact us</a></li>
+                        <li><a href="#" class="text-gray-600 hover:text-gray-900 text-sm">FAQ</a></li>
+                        <li><a href="#" class="text-gray-600 hover:text-gray-900 text-sm">Site status</a></li>
+                        <li><a href="#" class="text-gray-600 hover:text-gray-900 text-sm">Terms of Service</a></li>
+                        <li><a href="#" class="text-gray-600 hover:text-gray-900 text-sm">Privacy Policy</a></li>
+                    </ul>
+                    
+                    <!-- Social Icons -->
+                    <div class="flex gap-3 mt-6">
+                        <a href="#" class="text-gray-500 hover:text-gray-700">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="text-gray-500 hover:text-gray-700">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="text-gray-500 hover:text-gray-700">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zM5.838 12a6.162 6.162 0 1112.324 0 6.162 6.162 0 01-12.324 0zM12 16a4 4 0 110-8 4 4 0 010 8zm4.965-10.405a1.44 1.44 0 112.881.001 1.44 1.44 0 01-2.881-.001z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Empty column for spacing -->
+                <div></div>
+
+                <!-- App Store Buttons -->
+                <div class="flex flex-col items-end space-y-3">
+                    <!-- Google Play Button -->
+                    <a href="#" class="inline-block">
+                        <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTM1IiBoZWlnaHQ9IjQwIiB2aWV3Qm94PSIwIDAgMTM1IDQwIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxyZWN0IHdpZHRoPSIxMzUiIGhlaWdodD0iNDAiIHJ4PSI1IiBmaWxsPSIjMDAwIi8+PHRleHQgeD0iNDUiIHk9IjE0IiBmaWxsPSIjZmZmIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTAiPkdFVCBJVCBPTjwvdGV4dD48dGV4dCB4PSI0NSIgeT0iMjgiIGZpbGw9IiNmZmYiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxNiI+R29vZ2xlIFBsYXk8L3RleHQ+PHBhdGggZD0iTTEwIDEwdjIwbDE1LTEweiIgZmlsbD0iIzNiZGI4NSIvPjwvc3ZnPg==" 
+                             alt="Get it on Google Play" 
+                             class="h-10">
+                    </a>
+                    
+                    <!-- App Store Button -->
+                    <a href="#" class="inline-block">
+                        <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTM1IiBoZWlnaHQ9IjQwIiB2aWV3Qm94PSIwIDAgMTM1IDQwIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxyZWN0IHdpZHRoPSIxMzUiIGhlaWdodD0iNDAiIHJ4PSI1IiBmaWxsPSIjMDAwIi8+PHRleHQgeD0iNDAiIHk9IjE0IiBmaWxsPSIjZmZmIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTAiPkRvd25sb2FkIG9uIHRoZTwvdGV4dD48dGV4dCB4PSI0MCIgeT0iMjgiIGZpbGw9IiNmZmYiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxNiI+QXBwIFN0b3JlPC90ZXh0PjxwYXRoIGQ9Ik0yNSAyMGMwLTEuNjU3IDEuMzQzLTMgMy0zczMgMS4zNDMgMyAzLTEuMzQzIDMtMyAzLTMtMS4zNDMtMy0zeiIgZmlsbD0iI2ZmZiIvPjwvc3ZnPg==" 
+                             alt="Download on the App Store" 
+                             class="h-10">
+                    </a>
+                    
+                    <!-- Made with love text -->
+                    <p class="text-gray-600 text-sm mt-4">
+                        Made with :) in Providence, RI, USA
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Decorative Mountain/Geometric Pattern at Bottom -->
+        <div class="absolute bottom-0 left-0 right-0 h-24 overflow-hidden">
+            <svg class="absolute bottom-0 w-full h-full" preserveAspectRatio="none" viewBox="0 0 1440 100">
+                <!-- Dark gray mountain -->
+                <polygon points="0,100 180,20 360,100" fill="#4a5568"/>
+                
+                <!-- Teal diamond -->
+                <polygon points="280,100 380,40 480,100" fill="#14b8a6"/>
+                
+                <!-- Orange/coral triangle -->
+                <polygon points="380,100 480,50 580,100" fill="#fb923c"/>
+                
+                <!-- Red triangle -->
+                <polygon points="480,100 530,40 580,100" fill="#ef4444"/>
+                
+                <!-- Light teal triangle -->
+                <polygon points="530,100 600,30 670,100" fill="#5eead4"/>
+                
+                <!-- Dark gray mountain -->
+                <polygon points="600,100 750,20 900,100" fill="#4a5568"/>
+                
+                <!-- Teal triangle -->
+                <polygon points="850,100 920,40 990,100" fill="#14b8a6"/>
+                
+                <!-- Dark teal triangle -->
+                <polygon points="900,100 950,50 1000,100" fill="#0f766e"/>
+                
+                <!-- Purple triangle -->
+                <polygon points="950,100 1020,40 1090,100" fill="#a78bfa"/>
+                
+                <!-- Light purple triangle -->
+                <polygon points="990,100 1040,50 1090,100" fill="#c4b5fd"/>
+                
+                <!-- Dark green triangle -->
+                <polygon points="1040,100 1140,20 1240,100" fill="#064e3b"/>
+                
+                <!-- Cyan triangle -->
+                <polygon points="1140,100 1240,40 1340,100" fill="#06b6d4"/>
+                
+                <!-- Orange triangle -->
+                <polygon points="1340,100 1390,50 1440,100" fill="#fb923c"/>
+            </svg>
+        </div>
+    </footer>
+    </div>
+    <script src="script.js"></script>
+</bod>
+</html>
